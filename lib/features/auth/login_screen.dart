@@ -31,4 +31,36 @@ class LoginScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 20),
                 ElevatedButton(
-           
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => const StudentHome(),
+                      ),
+                    );
+                  },
+                  child: const Text('Student Login'),
+                ),
+                ElevatedButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => const TeacherHome(),
+                      ),
+                    );
+                  },
+                  child: const Text('Teacher Login'),
+                ),
+                OutlinedButton(
+                  onPressed: () {},
+                  child: const Text('Face Recognition Login'),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
